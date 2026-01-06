@@ -7,7 +7,3 @@ x = w / ((3n + 1) / 2)
 x = 2w / (3n + 1)
 
 storepass: PPt88530#2@JKp
-
-
-FAN:
-APP_ID: 931970114021649

@@ -47,7 +47,7 @@ class AdCubit extends Cubit<AdState> {
   }
 
   final String bannerAdUnitId = kReleaseMode
-      ? 'ca-app-pub-3412452078411601/8533341079'
+      ? 'ca-app-pub-9288644071613754/3797317850'
       : 'ca-app-pub-3940256099942544/6300978111';
 
   BannerAd getBannerAdWidget() {
@@ -77,7 +77,7 @@ class AdCubit extends Cubit<AdState> {
   }
 
   final String interstitialAdUnitId = kReleaseMode
-      ? 'ca-app-pub-3412452078411601/1902793040'
+      ? 'ca-app-pub-9288644071613754/3414174471'
       : 'ca-app-pub-3940256099942544/1033173712';
 
   void showInterstitialAd() {
@@ -104,7 +104,7 @@ class AdCubit extends Cubit<AdState> {
   }
 
   final String rewardedAdUnitId = kReleaseMode
-      ? 'ca-app-pub-3412452078411601/4312198496'
+      ? 'ca-app-pub-9288644071613754/1350283762'
       : 'ca-app-pub-3940256099942544/5224354917';
 
   RewardedAd? _rewardedAd;

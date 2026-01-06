@@ -30,7 +30,7 @@
         <!-- Admob -->
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-3412452078411601~3939489944"/>
+            android:value="ca-app-pub-9288644071613754~5329891373"/>
     </application>
     <queries>
       <!-- If your app opens https URLs -->

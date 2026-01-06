@@ -25,6 +25,7 @@ class ActionKeyboardRow extends StatelessWidget {
         final modifiedChars = List.of(chars);
         final size = MediaQuery.of(context).size;
         final padding = size.width * 0.03;
+        final paddingVertical = padding * .5;
         log(padding);
 
         if (state.isMultiplayer && isLastRow) modifiedChars.add('last');
@@ -51,14 +52,14 @@ class ActionKeyboardRow extends StatelessWidget {
             }
             if (index == 0) {
               return Padding(
-                padding: EdgeInsets.fromLTRB(0, padding, padding, padding),
+                padding: EdgeInsets.fromLTRB(0, paddingVertical, padding, paddingVertical),
                 child: (state.isMultiplayer)
                     ? MultiplayerKeyboardButton(char)
                     : ActionKeyboardButton(char),
               );
             }
             return Padding(
-              padding: EdgeInsets.fromLTRB(padding, padding, 0, padding),
+              padding: EdgeInsets.fromLTRB(padding, paddingVertical, 0, paddingVertical),
               child: (state.isMultiplayer)
                   ? MultiplayerKeyboardButton(char)
                   : ActionKeyboardButton(char),
